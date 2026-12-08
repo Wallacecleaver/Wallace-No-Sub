@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tableau de bord · Wallace No Sub</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="dashboard.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <span class="brand"><span class="mark" aria-hidden="true">W</span>Wallace No Sub</span>
+    <span class="environment" id="environment">Aperçu local</span>
+  </header>
+
+  <main class="layout">
+    <section class="hero" aria-labelledby="page-title">
+      <div class="hero-content">
+        <h1 id="page-title">Tableau de bord</h1>
+        <p>Consultez les informations de l’extension et personnalisez son apparence.</p>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <span class="window window-back"></span>
+        <span class="window window-front"><i></i><i></i><i></i></span>
+      </div>
+    </section>
+
+    <div class="sections">
+      <section class="card" aria-labelledby="installation-title">
+        <h2 id="installation-title">Installation</h2>
+        <dl class="details">
+          <div><dt>Version</dt><dd id="version">—</dd></div>
+          <div><dt>Version du manifeste</dt><dd id="manifest-version">—</dd></div>
+        </dl>
+      </section>
+
+      <section class="card appearance" aria-labelledby="appearance-title">
+        <h2 id="appearance-title">Apparence</h2>
+        <form id="appearance">
+          <fieldset>
+            <legend>Thème du tableau de bord</legend>
+            <div class="theme-options">
+              <label><input type="radio" name="theme" value="system" checked><span>Système</span></label>
+              <label><input type="radio" name="theme" value="light"><span>Clair</span></label>
+              <label><input type="radio" name="theme" value="dark"><span>Sombre</span></label>
+            </div>
+          </fieldset>
+        </form>
+        <p class="muted" id="theme-note" role="status">La préférence est enregistrée dans ce navigateur.</p>
+      </section>
+
+      <section class="card" aria-labelledby="access-title">
+        <h2 id="access-title">Accès déclarés</h2>
+        <p class="muted" id="access-summary">Ouvrez le tableau de bord depuis l’extension pour consulter ses accès.</p>
+        <ul class="host-list" id="host-list" hidden></ul>
+      </section>
+
+      <section class="card" aria-labelledby="project-title">
+        <h2 id="project-title">Projet</h2>
+        <div class="project-links">
+          <a href="https://github.com/Wallacecleaver/Wallace-No-Sub" target="_blank" rel="noreferrer">Voir le dépôt <span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/Wallacecleaver/Wallace-No-Sub/issues" target="_blank" rel="noreferrer">Signaler un problème <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

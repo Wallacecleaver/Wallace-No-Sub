@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Wallace No Sub",
+  "version": "0.1.0",
+  "description": "Tableau de bord et préférences locales de Wallace No Sub.",
+  "action": {
+    "default_title": "Wallace No Sub",
+    "default_popup": "dashboard/popup.html"
+  },
+  "options_ui": {
+    "page": "dashboard/index.html",
+    "open_in_tab": true
+  }
+}
